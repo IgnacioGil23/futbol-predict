@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-30T17:52:21+00:00",
+  "generated_at": "2026-12-02T00:47:17+00:00",
   "window": 190,
   "counts": {
-    "logged": 113,
-    "logged_live": 63,
+    "logged": 114,
+    "logged_live": 64,
     "logged_reconstructed": 50,
     "evaluated": 113,
     "evaluated_live": 63,
-    "pending": 0
+    "pending": 1
   },
   "model_versions": [
     "02dfa76b769d",
@@ -31,8 +31,8 @@
       "model_versions": [
         "ec5a7a4752bc"
       ],
-      "logged": 113,
-      "logged_live": 63,
+      "logged": 114,
+      "logged_live": 64,
       "logged_reconstructed": 50,
       "evaluation": "al terminar la temporada 2026-27 (julio de 2027)"
     },
@@ -44,8 +44,8 @@
       "model_versions": [
         "ced0b252cafe"
       ],
-      "logged": 113,
-      "logged_live": 63,
+      "logged": 114,
+      "logged_live": 64,
       "logged_reconstructed": 50,
       "evaluation": "al terminar la temporada 2026-27 (julio de 2027)"
     }
