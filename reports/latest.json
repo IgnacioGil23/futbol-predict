@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-02T00:47:17+00:00",
+  "generated_at": "2026-12-05T14:59:06+00:00",
   "window": 190,
   "counts": {
-    "logged": 114,
-    "logged_live": 64,
+    "logged": 117,
+    "logged_live": 67,
     "logged_reconstructed": 50,
-    "evaluated": 113,
-    "evaluated_live": 63,
-    "pending": 1
+    "evaluated": 114,
+    "evaluated_live": 64,
+    "pending": 3
   },
   "model_versions": [
     "02dfa76b769d",
@@ -31,8 +31,8 @@
       "model_versions": [
         "ec5a7a4752bc"
       ],
-      "logged": 114,
-      "logged_live": 64,
+      "logged": 117,
+      "logged_live": 67,
       "logged_reconstructed": 50,
       "evaluation": "al terminar la temporada 2026-27 (julio de 2027)"
     },
@@ -44,8 +44,8 @@
       "model_versions": [
         "ced0b252cafe"
       ],
-      "logged": 114,
-      "logged_live": 64,
+      "logged": 117,
+      "logged_live": 67,
       "logged_reconstructed": 50,
       "evaluation": "al terminar la temporada 2026-27 (julio de 2027)"
     }
@@ -55,8 +55,8 @@
   "indicators": {
     "gap_vs_market": {
       "description": "Brecha de log loss contra Bet365 pre-cierre (modelo − mercado)",
-      "value": 0.0033018604702202722,
-      "n": 113,
+      "value": 0.004027976612826563,
+      "n": 114,
       "status": "insuficiente",
       "status_label": "Datos insuficientes",
       "normal_range": [
@@ -72,8 +72,8 @@
     },
     "goals_ratio": {
       "description": "Goles reales / goles esperados",
-      "value": 1.0370926220026928,
-      "n": 113,
+      "value": 1.0345607303461695,
+      "n": 114,
       "status": "insuficiente",
       "status_label": "Datos insuficientes",
       "normal_range": [
@@ -89,8 +89,8 @@
     },
     "draws_diff_pp": {
       "description": "Empates reales − esperados (puntos porcentuales)",
-      "value": 4.539975338191934,
-      "n": 113,
+      "value": 5.1679711685586724,
+      "n": 114,
       "status": "insuficiente",
       "status_label": "Datos insuficientes",
       "normal_range": [
@@ -106,8 +106,8 @@
     },
     "home_residual": {
       "description": "Diferencia de gol real − esperada del local (goles por partido)",
-      "value": -0.030184920353982292,
-      "n": 113,
+      "value": -0.03647077192982456,
+      "n": 114,
       "status": "insuficiente",
       "status_label": "Datos insuficientes",
       "normal_range": [
@@ -124,33 +124,33 @@
   },
   "season": {
     "season": "2026-27",
-    "matches": 113,
-    "with_market": 113,
-    "live": 63,
+    "matches": 114,
+    "with_market": 114,
+    "live": 64,
     "model": {
-      "log_loss": 1.0398413718715729,
-      "rps": 0.21194161198606562,
-      "brier": 0.6262775823166941,
-      "accuracy": 0.49557522123893805
+      "log_loss": 1.043286715872676,
+      "rps": 0.21160302875335013,
+      "brier": 0.6289092419116178,
+      "accuracy": 0.49122807017543857
     },
     "market": {
-      "log_loss": 1.0365395114013527,
-      "rps": 0.21053327541834863,
-      "brier": 0.6238466295801441,
-      "accuracy": 0.4690265486725664
+      "log_loss": 1.0392587392598494,
+      "rps": 0.21019176256934996,
+      "brier": 0.6261865096815991,
+      "accuracy": 0.4649122807017544
     },
-    "gap_vs_market": 0.0033018604702202722,
+    "gap_vs_market": 0.004027976612826563,
     "gap_ci": [
-      -0.02263786981420738,
-      0.027718510494926542
+      -0.02184822271888492,
+      0.029720920333089183
     ],
     "goals": {
-      "expected": 305.66218799999996,
-      "actual": 317.0
+      "expected": 308.34342599999997,
+      "actual": 319.0
     },
     "draws": {
-      "expected": 26.869827867843114,
-      "actual": 32.0
+      "expected": 27.108512867843114,
+      "actual": 33.0
     }
   },
   "calibration": [
@@ -166,11 +166,11 @@
     {
       "outcome": "H",
       "bin": 2,
-      "n": 47,
-      "mean_predicted": 0.4973,
-      "observed": 0.4468,
-      "ci_low": 0.3141,
-      "ci_high": 0.5875
+      "n": 48,
+      "mean_predicted": 0.4984,
+      "observed": 0.4375,
+      "ci_low": 0.307,
+      "ci_high": 0.5772
     },
     {
       "outcome": "H",
@@ -193,11 +193,11 @@
     {
       "outcome": "D",
       "bin": 1,
-      "n": 100,
-      "mean_predicted": 0.248,
-      "observed": 0.3,
-      "ci_low": 0.2189,
-      "ci_high": 0.3958
+      "n": 101,
+      "mean_predicted": 0.2479,
+      "observed": 0.3069,
+      "ci_low": 0.2254,
+      "ci_high": 0.4026
     },
     {
       "outcome": "A",
@@ -211,11 +211,11 @@
     {
       "outcome": "A",
       "bin": 1,
-      "n": 58,
-      "mean_predicted": 0.2908,
-      "observed": 0.2586,
-      "ci_low": 0.1635,
-      "ci_high": 0.3838
+      "n": 59,
+      "mean_predicted": 0.2895,
+      "observed": 0.2542,
+      "ci_low": 0.1606,
+      "ci_high": 0.378
     },
     {
       "outcome": "A",
@@ -905,9 +905,38 @@
       "n": 113,
       "gap": 0.003301860470220272,
       "source": "vivo"
+    },
+    {
+      "date": "2026-12-03",
+      "n": 114,
+      "gap": 0.004027976612826562,
+      "source": "vivo"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-03",
+      "home_team": "Tottenham",
+      "away_team": "Fulham",
+      "score": [
+        1,
+        1
+      ],
+      "result": "D",
+      "p": [
+        0.5493,
+        0.2387,
+        0.212
+      ],
+      "market": [
+        0.5564,
+        0.2601,
+        0.1835
+      ],
+      "p_actual": 0.2387,
+      "source": "vivo",
+      "model_version": "02dfa76b769d"
+    },
     {
       "date": "2026-11-29",
       "home_team": "Sunderland",
@@ -1572,29 +1601,6 @@
         0.3156
       ],
       "p_actual": 0.2703,
-      "source": "vivo",
-      "model_version": "02dfa76b769d"
-    },
-    {
-      "date": "2026-11-01",
-      "home_team": "Liverpool",
-      "away_team": "Arsenal",
-      "score": [
-        0,
-        1
-      ],
-      "result": "A",
-      "p": [
-        0.3214,
-        0.2625,
-        0.4161
-      ],
-      "market": [
-        0.3264,
-        0.2764,
-        0.3972
-      ],
-      "p_actual": 0.4161,
       "source": "vivo",
       "model_version": "02dfa76b769d"
     }
