@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-05T14:59:06+00:00",
+  "generated_at": "2026-12-08T17:30:34+00:00",
   "window": 190,
   "counts": {
     "logged": 117,
     "logged_live": 67,
     "logged_reconstructed": 50,
-    "evaluated": 114,
-    "evaluated_live": 64,
-    "pending": 3
+    "evaluated": 117,
+    "evaluated_live": 67,
+    "pending": 0
   },
   "model_versions": [
     "02dfa76b769d",
@@ -55,8 +55,8 @@
   "indicators": {
     "gap_vs_market": {
       "description": "Brecha de log loss contra Bet365 pre-cierre (modelo − mercado)",
-      "value": 0.004027976612826563,
-      "n": 114,
+      "value": 0.004570965523162621,
+      "n": 117,
       "status": "insuficiente",
       "status_label": "Datos insuficientes",
       "normal_range": [
@@ -72,8 +72,8 @@
     },
     "goals_ratio": {
       "description": "Goles reales / goles esperados",
-      "value": 1.0345607303461695,
-      "n": 114,
+      "value": 1.0308391337270613,
+      "n": 117,
       "status": "insuficiente",
       "status_label": "Datos insuficientes",
       "normal_range": [
@@ -89,8 +89,8 @@
     },
     "draws_diff_pp": {
       "description": "Empates reales − esperados (puntos porcentuales)",
-      "value": 5.1679711685586724,
-      "n": 114,
+      "value": 6.099565286153533,
+      "n": 117,
       "status": "insuficiente",
       "status_label": "Datos insuficientes",
       "normal_range": [
@@ -106,8 +106,8 @@
     },
     "home_residual": {
       "description": "Diferencia de gol real − esperada del local (goles por partido)",
-      "value": -0.03647077192982456,
-      "n": 114,
+      "value": -0.048849658119658114,
+      "n": 117,
       "status": "insuficiente",
       "status_label": "Datos insuficientes",
       "normal_range": [
@@ -124,53 +124,53 @@
   },
   "season": {
     "season": "2026-27",
-    "matches": 114,
-    "with_market": 114,
-    "live": 64,
+    "matches": 117,
+    "with_market": 117,
+    "live": 67,
     "model": {
-      "log_loss": 1.043286715872676,
-      "rps": 0.21160302875335013,
-      "brier": 0.6289092419116178,
-      "accuracy": 0.49122807017543857
+      "log_loss": 1.0523843912372388,
+      "rps": 0.2124164261574772,
+      "brier": 0.6352750747563504,
+      "accuracy": 0.47863247863247865
     },
     "market": {
-      "log_loss": 1.0392587392598494,
-      "rps": 0.21019176256934996,
-      "brier": 0.6261865096815991,
-      "accuracy": 0.4649122807017544
+      "log_loss": 1.047813425714076,
+      "rps": 0.21118184460962727,
+      "brier": 0.6322859002892333,
+      "accuracy": 0.452991452991453
     },
-    "gap_vs_market": 0.004027976612826563,
+    "gap_vs_market": 0.004570965523162621,
     "gap_ci": [
-      -0.02184822271888492,
-      0.029720920333089183
+      -0.020317011598180897,
+      0.02892889264301268
     ],
     "goals": {
-      "expected": 308.34342599999997,
-      "actual": 319.0
+      "expected": 316.24721,
+      "actual": 326.0
     },
     "draws": {
-      "expected": 27.108512867843114,
-      "actual": 33.0
+      "expected": 27.863508615200367,
+      "actual": 35.0
     }
   },
   "calibration": [
     {
       "outcome": "H",
       "bin": 1,
-      "n": 39,
-      "mean_predicted": 0.3171,
-      "observed": 0.2308,
-      "ci_low": 0.1265,
-      "ci_high": 0.3834
+      "n": 40,
+      "mean_predicted": 0.3157,
+      "observed": 0.225,
+      "ci_low": 0.1232,
+      "ci_high": 0.375
     },
     {
       "outcome": "H",
       "bin": 2,
-      "n": 48,
-      "mean_predicted": 0.4984,
-      "observed": 0.4375,
-      "ci_low": 0.307,
-      "ci_high": 0.5772
+      "n": 50,
+      "mean_predicted": 0.4982,
+      "observed": 0.42,
+      "ci_low": 0.2938,
+      "ci_high": 0.5577
     },
     {
       "outcome": "H",
@@ -193,11 +193,11 @@
     {
       "outcome": "D",
       "bin": 1,
-      "n": 101,
-      "mean_predicted": 0.2479,
-      "observed": 0.3069,
-      "ci_low": 0.2254,
-      "ci_high": 0.4026
+      "n": 104,
+      "mean_predicted": 0.248,
+      "observed": 0.3173,
+      "ci_low": 0.2357,
+      "ci_high": 0.4119
     },
     {
       "outcome": "A",
@@ -211,20 +211,20 @@
     {
       "outcome": "A",
       "bin": 1,
-      "n": 59,
-      "mean_predicted": 0.2895,
-      "observed": 0.2542,
-      "ci_low": 0.1606,
-      "ci_high": 0.378
+      "n": 61,
+      "mean_predicted": 0.2883,
+      "observed": 0.2623,
+      "ci_low": 0.1684,
+      "ci_high": 0.3844
     },
     {
       "outcome": "A",
       "bin": 2,
-      "n": 27,
-      "mean_predicted": 0.4824,
-      "observed": 0.4815,
-      "ci_low": 0.3074,
-      "ci_high": 0.6601
+      "n": 28,
+      "mean_predicted": 0.4825,
+      "observed": 0.4643,
+      "ci_low": 0.2953,
+      "ci_high": 0.6419
     }
   ],
   "cumulative": [
@@ -911,9 +911,96 @@
       "n": 114,
       "gap": 0.004027976612826562,
       "source": "vivo"
+    },
+    {
+      "date": "2026-12-06",
+      "n": 115,
+      "gap": 0.004953746232758746,
+      "source": "vivo"
+    },
+    {
+      "date": "2026-12-06",
+      "n": 116,
+      "gap": 0.004075193973051618,
+      "source": "vivo"
+    },
+    {
+      "date": "2026-12-06",
+      "n": 117,
+      "gap": 0.004570965523162621,
+      "source": "vivo"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-06",
+      "home_team": "Tottenham",
+      "away_team": "Arsenal",
+      "score": [
+        1,
+        1
+      ],
+      "result": "D",
+      "p": [
+        0.2615,
+        0.2526,
+        0.4859
+      ],
+      "market": [
+        0.2276,
+        0.2688,
+        0.5036
+      ],
+      "p_actual": 0.2526,
+      "source": "vivo",
+      "model_version": "02dfa76b769d"
+    },
+    {
+      "date": "2026-12-06",
+      "home_team": "Newcastle",
+      "away_team": "Sunderland",
+      "score": [
+        0,
+        1
+      ],
+      "result": "A",
+      "p": [
+        0.5216,
+        0.2458,
+        0.2326
+      ],
+      "market": [
+        0.5527,
+        0.2362,
+        0.2111
+      ],
+      "p_actual": 0.2326,
+      "source": "vivo",
+      "model_version": "02dfa76b769d"
+    },
+    {
+      "date": "2026-12-06",
+      "home_team": "Everton",
+      "away_team": "Fulham",
+      "score": [
+        2,
+        2
+      ],
+      "result": "D",
+      "p": [
+        0.4673,
+        0.2566,
+        0.2761
+      ],
+      "market": [
+        0.4075,
+        0.2866,
+        0.3059
+      ],
+      "p_actual": 0.2566,
+      "source": "vivo",
+      "model_version": "02dfa76b769d"
+    },
     {
       "date": "2026-12-03",
       "home_team": "Tottenham",
@@ -1532,75 +1619,6 @@
         0.3648
       ],
       "p_actual": 0.4389,
-      "source": "vivo",
-      "model_version": "02dfa76b769d"
-    },
-    {
-      "date": "2026-11-07",
-      "home_team": "Fulham",
-      "away_team": "Newcastle",
-      "score": [
-        1,
-        1
-      ],
-      "result": "D",
-      "p": [
-        0.401,
-        0.2639,
-        0.3352
-      ],
-      "market": [
-        0.4659,
-        0.259,
-        0.2751
-      ],
-      "p_actual": 0.2639,
-      "source": "vivo",
-      "model_version": "02dfa76b769d"
-    },
-    {
-      "date": "2026-11-07",
-      "home_team": "Arsenal",
-      "away_team": "Hull",
-      "score": [
-        1,
-        0
-      ],
-      "result": "H",
-      "p": [
-        0.8647,
-        0.0962,
-        0.0391
-      ],
-      "market": [
-        0.8298,
-        0.1176,
-        0.0526
-      ],
-      "p_actual": 0.8647,
-      "source": "vivo",
-      "model_version": "02dfa76b769d"
-    },
-    {
-      "date": "2026-11-02",
-      "home_team": "Newcastle",
-      "away_team": "Everton",
-      "score": [
-        0,
-        1
-      ],
-      "result": "A",
-      "p": [
-        0.4742,
-        0.2554,
-        0.2703
-      ],
-      "market": [
-        0.4157,
-        0.2686,
-        0.3156
-      ],
-      "p_actual": 0.2703,
       "source": "vivo",
       "model_version": "02dfa76b769d"
     }
