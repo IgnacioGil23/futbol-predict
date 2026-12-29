@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-26T12:12:32+00:00",
+  "generated_at": "2026-12-29T14:17:56+00:00",
   "window": 190,
   "counts": {
-    "logged": 135,
-    "logged_live": 85,
+    "logged": 142,
+    "logged_live": 92,
     "logged_reconstructed": 50,
-    "evaluated": 132,
-    "evaluated_live": 82,
-    "pending": 3
+    "evaluated": 135,
+    "evaluated_live": 85,
+    "pending": 7
   },
   "model_versions": [
     "02dfa76b769d",
@@ -31,8 +31,8 @@
       "model_versions": [
         "ec5a7a4752bc"
       ],
-      "logged": 135,
-      "logged_live": 85,
+      "logged": 142,
+      "logged_live": 92,
       "logged_reconstructed": 50,
       "evaluation": "al terminar la temporada 2026-27 (julio de 2027)"
     },
@@ -44,8 +44,8 @@
       "model_versions": [
         "ced0b252cafe"
       ],
-      "logged": 135,
-      "logged_live": 85,
+      "logged": 142,
+      "logged_live": 92,
       "logged_reconstructed": 50,
       "evaluation": "al terminar la temporada 2026-27 (julio de 2027)"
     }
@@ -55,8 +55,8 @@
   "indicators": {
     "gap_vs_market": {
       "description": "Brecha de log loss contra Bet365 pre-cierre (modelo − mercado)",
-      "value": 0.008484455119013181,
-      "n": 132,
+      "value": 0.0090382188356888,
+      "n": 135,
       "status": "insuficiente",
       "status_label": "Datos insuficientes",
       "normal_range": [
@@ -72,8 +72,8 @@
     },
     "goals_ratio": {
       "description": "Goles reales / goles esperados",
-      "value": 1.0597408909971715,
-      "n": 132,
+      "value": 1.057970524634208,
+      "n": 135,
       "status": "insuficiente",
       "status_label": "Datos insuficientes",
       "normal_range": [
@@ -89,8 +89,8 @@
     },
     "draws_diff_pp": {
       "description": "Empates reales − esperados (puntos porcentuales)",
-      "value": 5.738145787835328,
-      "n": 132,
+      "value": 5.831649214772321,
+      "n": 135,
       "status": "insuficiente",
       "status_label": "Datos insuficientes",
       "normal_range": [
@@ -106,8 +106,8 @@
     },
     "home_residual": {
       "description": "Diferencia de gol real − esperada del local (goles por partido)",
-      "value": -0.09305528787878789,
-      "n": 132,
+      "value": -0.08052816296296297,
+      "n": 135,
       "status": "insuficiente",
       "status_label": "Datos insuficientes",
       "normal_range": [
@@ -124,53 +124,53 @@
   },
   "season": {
     "season": "2026-27",
-    "matches": 132,
-    "with_market": 132,
-    "live": 82,
+    "matches": 135,
+    "with_market": 135,
+    "live": 85,
     "model": {
-      "log_loss": 1.0455030158939955,
-      "rps": 0.21098295360636923,
-      "brier": 0.6306473647011307,
-      "accuracy": 0.4772727272727273
+      "log_loss": 1.044278136028973,
+      "rps": 0.21024118911005732,
+      "brier": 0.6301455225776093,
+      "accuracy": 0.48148148148148145
     },
     "market": {
-      "log_loss": 1.0370185607749822,
-      "rps": 0.2086066903535636,
-      "brier": 0.6246397480984488,
-      "accuracy": 0.4621212121212121
+      "log_loss": 1.035239917193284,
+      "rps": 0.2077158883592696,
+      "brier": 0.6238022993338908,
+      "accuracy": 0.4666666666666667
     },
-    "gap_vs_market": 0.008484455119013181,
+    "gap_vs_market": 0.0090382188356888,
     "gap_ci": [
-      -0.01502858437350086,
-      0.031475099708842345
+      -0.012755003092637095,
+      0.03141884644415943
     ],
     "goals": {
-      "expected": 356.690964,
-      "actual": 378.0
+      "expected": 364.84948399999996,
+      "actual": 386.0
     },
     "draws": {
-      "expected": 31.42564756005737,
-      "actual": 39.0
+      "expected": 32.127273560057375,
+      "actual": 40.0
     }
   },
   "calibration": [
     {
       "outcome": "H",
       "bin": 1,
-      "n": 46,
-      "mean_predicted": 0.3149,
-      "observed": 0.2391,
-      "ci_low": 0.1391,
-      "ci_high": 0.3794
+      "n": 47,
+      "mean_predicted": 0.313,
+      "observed": 0.234,
+      "ci_low": 0.136,
+      "ci_high": 0.3722
     },
     {
       "outcome": "H",
       "bin": 2,
-      "n": 54,
-      "mean_predicted": 0.4988,
-      "observed": 0.4259,
-      "ci_low": 0.3033,
-      "ci_high": 0.5584
+      "n": 55,
+      "mean_predicted": 0.4984,
+      "observed": 0.4364,
+      "ci_low": 0.3137,
+      "ci_high": 0.5673
     },
     {
       "outcome": "H",
@@ -193,11 +193,11 @@
     {
       "outcome": "D",
       "bin": 1,
-      "n": 117,
-      "mean_predicted": 0.2477,
-      "observed": 0.3162,
-      "ci_low": 0.239,
-      "ci_high": 0.4052
+      "n": 120,
+      "mean_predicted": 0.2473,
+      "observed": 0.3167,
+      "ci_low": 0.2402,
+      "ci_high": 0.4045
     },
     {
       "outcome": "A",
@@ -211,20 +211,20 @@
     {
       "outcome": "A",
       "bin": 1,
-      "n": 66,
-      "mean_predicted": 0.2898,
-      "observed": 0.2727,
-      "ci_low": 0.18,
-      "ci_high": 0.3904
+      "n": 67,
+      "mean_predicted": 0.2895,
+      "observed": 0.2687,
+      "ci_low": 0.1772,
+      "ci_high": 0.3852
     },
     {
       "outcome": "A",
       "bin": 2,
-      "n": 32,
-      "mean_predicted": 0.4802,
-      "observed": 0.4688,
-      "ci_low": 0.3087,
-      "ci_high": 0.6355
+      "n": 33,
+      "mean_predicted": 0.4817,
+      "observed": 0.4848,
+      "ci_low": 0.325,
+      "ci_high": 0.6478
     }
   ],
   "cumulative": [
@@ -1019,9 +1019,96 @@
       "n": 132,
       "gap": 0.008484455119013181,
       "source": "vivo"
+    },
+    {
+      "date": "2026-12-27",
+      "n": 133,
+      "gap": 0.009180853281033614,
+      "source": "vivo"
+    },
+    {
+      "date": "2026-12-27",
+      "n": 134,
+      "gap": 0.008837726119918822,
+      "source": "vivo"
+    },
+    {
+      "date": "2026-12-27",
+      "n": 135,
+      "gap": 0.0090382188356888,
+      "source": "vivo"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-27",
+      "home_team": "Man United",
+      "away_team": "Nott'm Forest",
+      "score": [
+        2,
+        0
+      ],
+      "result": "H",
+      "p": [
+        0.4754,
+        0.2552,
+        0.2694
+      ],
+      "market": [
+        0.4928,
+        0.2464,
+        0.2608
+      ],
+      "p_actual": 0.4754,
+      "source": "vivo",
+      "model_version": "02dfa76b769d"
+    },
+    {
+      "date": "2026-12-27",
+      "home_team": "Crystal Palace",
+      "away_team": "Arsenal",
+      "score": [
+        1,
+        1
+      ],
+      "result": "D",
+      "p": [
+        0.1455,
+        0.2035,
+        0.651
+      ],
+      "market": [
+        0.1294,
+        0.1961,
+        0.6745
+      ],
+      "p_actual": 0.2035,
+      "source": "vivo",
+      "model_version": "02dfa76b769d"
+    },
+    {
+      "date": "2026-12-27",
+      "home_team": "Coventry",
+      "away_team": "Chelsea",
+      "score": [
+        1,
+        3
+      ],
+      "result": "A",
+      "p": [
+        0.2274,
+        0.2429,
+        0.5297
+      ],
+      "market": [
+        0.207,
+        0.207,
+        0.5861
+      ],
+      "p_actual": 0.5297,
+      "source": "vivo",
+      "model_version": "02dfa76b769d"
+    },
     {
       "date": "2026-12-21",
       "home_team": "Chelsea",
@@ -1640,75 +1727,6 @@
         0.1367
       ],
       "p_actual": 0.6416,
-      "source": "vivo",
-      "model_version": "02dfa76b769d"
-    },
-    {
-      "date": "2026-11-28",
-      "home_team": "Ipswich",
-      "away_team": "Aston Villa",
-      "score": [
-        2,
-        2
-      ],
-      "result": "D",
-      "p": [
-        0.307,
-        0.2609,
-        0.4321
-      ],
-      "market": [
-        0.2597,
-        0.2488,
-        0.4915
-      ],
-      "p_actual": 0.2609,
-      "source": "vivo",
-      "model_version": "02dfa76b769d"
-    },
-    {
-      "date": "2026-11-23",
-      "home_team": "Brentford",
-      "away_team": "Everton",
-      "score": [
-        4,
-        0
-      ],
-      "result": "H",
-      "p": [
-        0.5196,
-        0.2462,
-        0.2341
-      ],
-      "market": [
-        0.4457,
-        0.2686,
-        0.2857
-      ],
-      "p_actual": 0.5196,
-      "source": "vivo",
-      "model_version": "02dfa76b769d"
-    },
-    {
-      "date": "2026-11-22",
-      "home_team": "Liverpool",
-      "away_team": "Man United",
-      "score": [
-        4,
-        0
-      ],
-      "result": "H",
-      "p": [
-        0.5399,
-        0.2412,
-        0.2189
-      ],
-      "market": [
-        0.5659,
-        0.2206,
-        0.2136
-      ],
-      "p_actual": 0.5399,
       "source": "vivo",
       "model_version": "02dfa76b769d"
     }
